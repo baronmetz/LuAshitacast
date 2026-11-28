@@ -57,6 +57,12 @@ local displacingAmmo = {
     ['Imperial Egg'] = true,
 }
 
+function hasRangeWeapon()
+    local currentRange = gData.GetEquipment().Range
+    local hasRangeWeapon = currentRange and currentRange.Name and currentRange.Name ~= '';
+    return hasRangeWeapon;
+end
+
 -- Copy a set without Main/Sub so EquipSet cannot wipe TP
 function setLeveller.withoutWeapons(set)
     if not set then return set end
@@ -67,7 +73,7 @@ function setLeveller.withoutWeapons(set)
         if (weaponSlots[key]) then
             -- skip
         -- skip swapping ammo if it would displace a ranged weapon
-        elseif (key == 'ammo' and displacingAmmo[v]) then
+        elseif (hasRangeWeapon() and key == 'ammo' and displacingAmmo[v]) then
             -- skip
         else
             copy[k] = v
@@ -117,8 +123,8 @@ end
 
 function setLeveller.equipItem(location, item)
     if (setLeveller.shouldLockWeapons()) then
-        var l = location:lower();
-        if (weaponSlots[l] or (l == 'ammo' and displacingAmmo[item])) then
+        local l = location:lower();
+        if (weaponSlots[l] or (hasRangeWeapon() and l == 'ammo' and displacingAmmo[item])) then
             return;
         end;
     end
@@ -133,8 +139,8 @@ end
 
 function setLeveller.equipInterimItem(location, item, delay)
     if (setLeveller.shouldLockWeapons()) then
-        var l = location:lower();
-        if (weaponSlots[l] or (l == 'ammo' and displacingAmmo[item])) then
+        local l = location:lower();
+        if (weaponSlots[l] or (hasRangeWeapon() and l == 'ammo' and displacingAmmo[item])) then
             return;
         end;
     end
