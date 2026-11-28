@@ -60,9 +60,9 @@ local idle = {
         Feet = 'Crow Gaiters',
     },
     ['Idle40'] = {
-        Ammo = 'Sweet Sachet',
         Main = 'Fencing Degen',
         Sub = 'Light Buckler',
+        Ammo = 'Sweet Sachet',
         Head = 'Mrc.Cpt. Headgear',
         Neck = 'Black Neckerchief',
         Ear1 = 'Geist Earring',
