@@ -44,13 +44,32 @@ function setLeveller.shouldLockWeapons(player)
     return (player.TP or 0) >= TP_LOCK
 end
 
+local weaponSlots = {
+    main = true,
+    sub = true,
+    range = true,
+}
+
+local displacingAmmo = {
+    ['Sweet Sachet'] = true,
+    ['Hedgehog Bomb'] = true,
+    ['Holy Ampulla'] = true,
+    ['Imperial Egg'] = true,
+}
+
 -- Copy a set without Main/Sub so EquipSet cannot wipe TP
 function setLeveller.withoutWeapons(set)
     if not set then return set end
     local copy = {}
     for k, v in pairs(set) do
-        if k ~= 'Main' and k ~= 'Sub' and k ~= 'main' and k ~= 'sub'
-         and k ~= 'Range' and k ~= 'range' then
+        local key = k:lower();
+        --skip swapping main sub or range weapons
+        if (weaponSlots[key]) then
+            -- skip
+        -- skip swapping ammo if it would displace a ranged weapon
+        else if (key == 'ammo' && displacingAmmo[v]) then
+            -- skip
+        else
             copy[k] = v
         end
     end
