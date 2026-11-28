@@ -116,9 +116,11 @@ function setLeveller.equipInterimLevelSet(player, set, sets, delay)
 end
 
 function setLeveller.equipItem(location, item)
-    if (weaponSlots[location:lower()]
-        and setLeveller.shouldLockWeapons()) then
-        return
+    if (setLeveller.shouldLockWeapons()) then
+        var l = location:lower();
+        if (weaponSlots[l] or (l == 'ammo' and displacingAmmo[item])) then
+            return;
+        end;
     end
 
     local slot = gData.GetEquipment()[location]
@@ -130,9 +132,11 @@ function setLeveller.equipItem(location, item)
 end
 
 function setLeveller.equipInterimItem(location, item, delay)
-    if (weaponSlots[location:lower()]
-        and setLeveller.shouldLockWeapons()) then
-        return
+    if (setLeveller.shouldLockWeapons()) then
+        var l = location:lower();
+        if (weaponSlots[l] or (l == 'ammo' and displacingAmmo[item])) then
+            return;
+        end;
     end
     debugPrint(chat.header('Interim Equipment Change:') .. chat.message(item) .. chat.message(' for ' .. delay .. 's.'));
     gFunc.SetMidDelay(delay);
