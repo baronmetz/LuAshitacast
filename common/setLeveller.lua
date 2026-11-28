@@ -67,7 +67,7 @@ function setLeveller.withoutWeapons(set)
         if (weaponSlots[key]) then
             -- skip
         -- skip swapping ammo if it would displace a ranged weapon
-        else if (key == 'ammo' && displacingAmmo[v]) then
+        elseif (key == 'ammo' and displacingAmmo[v]) then
             -- skip
         else
             copy[k] = v
@@ -116,8 +116,8 @@ function setLeveller.equipInterimLevelSet(player, set, sets, delay)
 end
 
 function setLeveller.equipItem(location, item)
-    if (location == 'Main' or location == 'Sub')
-        and setLeveller.shouldLockWeapons() then
+    if (weaponSlots[location:lower()]
+        and setLeveller.shouldLockWeapons()) then
         return
     end
 
@@ -130,8 +130,8 @@ function setLeveller.equipItem(location, item)
 end
 
 function setLeveller.equipInterimItem(location, item, delay)
-    if (location == 'Main' or location == 'Sub')
-        and setLeveller.shouldLockWeapons() then
+    if (weaponSlots[location:lower()]
+        and setLeveller.shouldLockWeapons()) then
         return
     end
     debugPrint(chat.header('Interim Equipment Change:') .. chat.message(item) .. chat.message(' for ' .. delay .. 's.'));
