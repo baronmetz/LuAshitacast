@@ -49,7 +49,8 @@ function setLeveller.withoutWeapons(set)
     if not set then return set end
     local copy = {}
     for k, v in pairs(set) do
-        if k ~= 'Main' and k ~= 'Sub' and k ~= 'main' and k ~= 'sub' and k ~= 'Range' and k ~= 'range' then
+        if k ~= 'Main' and k ~= 'Sub' and k ~= 'main' and k ~= 'sub'
+         and k ~= 'Range' and k ~= 'range' then
             copy[k] = v
         end
     end
