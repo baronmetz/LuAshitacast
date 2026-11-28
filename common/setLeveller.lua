@@ -63,7 +63,7 @@ function hasRangeWeapon()
     return hasRangeWeapon;
 end
 
--- Copy a set without Main/Sub so EquipSet cannot wipe TP
+-- Copy a set without Main/Sub/Range (or displacing ammo) so EquipSet cannot wipe TP
 function setLeveller.withoutWeapons(set)
     if not set then return set end
     local copy = {}
