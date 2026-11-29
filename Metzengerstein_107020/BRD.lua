@@ -8,6 +8,7 @@ local canCast = gFunc.LoadFile('common/canCast.lua');
 local aketon = gFunc.LoadFile('common/aketoncheck.lua');
 local practiceBRD = gFunc.LoadFile('common/brd/practiceBRD.lua');
 local staffTable = gFunc.LoadFile('common/staffTable.lua');
+local quoter = gFunc.LoadFile('common/quoter.lua');
 
 local idleSets      = gFunc.LoadFile('Metzengerstein_107020/sets/brd/idle.lua');
 local restSets      = gFunc.LoadFile('Metzengerstein_107020/sets/brd/rest.lua');
@@ -16,6 +17,8 @@ local interruptSets = gFunc.LoadFile('Metzengerstein_107020/sets/brd/interrupt.l
 local instrumentSets = gFunc.LoadFile('Metzengerstein_107020/sets/brd/instruments.lua');
 
 local resistWaterSets = gFunc.LoadFile('Metzengerstein_107020/sets/resists/water.lua');
+
+local commonSets = gFunc.LoadFile('common/sets/commonSets.lua');
 
 local profile = {};
 local sets = {
@@ -33,6 +36,8 @@ merge(sets, engagedSets);
 merge(sets, interruptSets);
 merge(sets, resistWaterSets);
 merge(sets, instrumentSets);
+
+merge(sets, commonSets);
 
 local fastCast = 0;
 profile.Sets = sets;
@@ -108,12 +113,6 @@ end
 profile.HandlePrecast = function()
     local player = gData.GetPlayer();
     local action = gData.GetAction();
-
-    if (string.match(action.Name, 'Cure') or string.match(action.Name, 'Curaga')) then
-        setLeveller.equipItem('Main', 'Rucke\'s Rung');
-        fastCast = 10;
-        return;
-    end
 
     fastCast = 0;
 end

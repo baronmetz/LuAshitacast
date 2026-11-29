@@ -20,6 +20,15 @@ local instruments = {
     ['Singing20'] = {
         Sub = 'Dream bell +1'
     },
+    ['Ballad'] = {
+        Range = 'Kingdom Horn',
+    }
+    ['Ballad50'] = {
+        Range = 'Kingdom Horn',
+    }
+    ['Ballad40'] = {
+        Range = 'Kingdom Horn',
+    }
     ['Mambo'] = {
         Range = 'Gemshorn',
     },

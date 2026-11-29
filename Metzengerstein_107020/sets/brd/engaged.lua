@@ -1,12 +1,12 @@
 local engaged = {
     ['Engaged'] = {
-        Main = 'Kingdom Dagger',
-        Sub = 'Centurion\'s Sword',
+        Main = 'Duel Rapier',
+        Sub = 'Corrosive Baselard',
         Waist = 'Tilt Belt',
     },
     ['Engaged40'] = {
-        Main = 'Kingdom Dagger',
-        Sub = 'Centurion\'s Sword',
+        Main = 'Duel Rapier',
+        Sub = 'Corrosive Baselard',
         Waist = 'Tilt Belt',
     },
     ['Engaged30'] = {
