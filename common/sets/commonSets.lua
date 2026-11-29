@@ -13,6 +13,14 @@ local commonSets = {
         Legs = 'Fisherman\'s Hose',
         Feet = 'Fisherman\'s Boots',
     },
+    ['BigFish'] = {
+        Range = 'Halcyon Rod',
+        Ammo = 'Shell Bug',
+        Body = 'Fsh. Tunica',
+        Hands = 'Fsh. Gloves',
+        Legs = 'Fisherman\'s Hose',
+        Feet = 'Fisherman\'s Boots',
+    },
     ['Clam'] = {
         Main = 'Club Hammer',
         Body = 'Taru. Maillot +1',

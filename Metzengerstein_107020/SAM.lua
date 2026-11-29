@@ -46,6 +46,8 @@ end
 
 profile.OnUnload = function()
     AshitaCore:GetChatManager():QueueCommand(-1, '/unbind H');
+    AshitaCore:GetChatManager():QueueCommand(-1, '/unbind G');
+    AshitaCore:GetChatManager():QueueCommand(-1, '/unbind ^G');
 end
 
 profile.HandleCommand = function(args)

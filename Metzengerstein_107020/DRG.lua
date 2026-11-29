@@ -119,12 +119,18 @@ profile.OnLoad = function()
     AshitaCore:GetChatManager():QueueCommand(-1, '/alias /resist /lac fwd resist');
     AshitaCore:GetChatManager():QueueCommand(-1, '/alias /weather /lac fwd weather');
     AshitaCore:GetChatManager():QueueCommand(-1, '/alias /harvest /lac fwd harvest');
+    AshitaCore:GetChatManager():QueueCommand(-1, '/alias /feesh /lac fwd feesh');
+    AshitaCore:GetChatManager():QueueCommand(-1, '/alias /BigFeesh /lac fwd BigFeesh');
 
     AshitaCore:GetChatManager():QueueCommand(-1, '/bind H /harvest');
+    AshitaCore:GetChatManager():QueueCommand(-1, '/bind G /feesh');
+    AshitaCore:GetChatManager():QueueCommand(-1, '/bind ^G /BigFeesh');
 end
 
 profile.OnUnload = function()
     AshitaCore:GetChatManager():QueueCommand(-1, '/unbind H');
+    AshitaCore:GetChatManager():QueueCommand(-1, '/unbind G');
+    AshitaCore:GetChatManager():QueueCommand(-1, '/unbind ^G');
 end
 
 profile.HandleCommand = function(args)

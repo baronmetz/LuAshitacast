@@ -200,17 +200,27 @@ function setLeveller.harvest(sets)
     gFunc.LockSet(gear, 30);
 
     -- Use the tool on the current target
-    AshitaCore:GetChatManager():QueueCommand(1, '/item "' .. tool .. '" <t>')
+    AshitaCore:GetChatManager():QueueCommand(500, '/item "' .. tool .. '" <t>')
 end
 
 function setLeveller.fish(sets)
     -- Equip Harvesting set (level-synced) and lock it briefly
     local player = gData.GetPlayer();
     local gear = sets['Fish'];
-    gFunc.LockSet(gear, 30);
+    gFunc.LockSet(gear, 300);
 
     -- Use the tool on the current target
-    AshitaCore:GetChatManager():QueueCommand(1, '/fish');
+    AshitaCore:GetChatManager():QueueCommand(1000, '/fish');
+end
+
+function setLeveller.bigFish(sets)
+    -- Equip Harvesting set (level-synced) and lock it briefly
+    local player = gData.GetPlayer();
+    local gear = sets['BigFish'];
+    gFunc.LockSet(gear, 300);
+
+    -- Use the tool on the current target
+    AshitaCore:GetChatManager():QueueCommand(1000, '/fish');
 end
 
 return setLeveller;
