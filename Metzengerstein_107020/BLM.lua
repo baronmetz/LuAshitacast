@@ -164,6 +164,14 @@ profile.HandleCommand = function(args)
     if (cmd == 'harvest') then
         setLeveller.harvest(sets);
     end
+
+    if (cmd == 'feesh') then
+        setLeveller.fish(sets);
+    end
+
+    if (cmd == 'BigFeesh') then
+        setLeveller.bigFish(sets);
+    end
 end
 
 profile.HandleDefault = function()

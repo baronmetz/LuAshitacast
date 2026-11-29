@@ -25,6 +25,8 @@ local divineSets    = gFunc.LoadFile('Metzengerstein_107020/sets/blu/divine.lua'
 local resistWaterSets = gFunc.LoadFile('Metzengerstein_107020/sets/resists/water.lua');
 local resistIceSets = gFunc.LoadFile('Metzengerstein_107020/sets/resists/ice.lua');
 
+local commonSets = gFunc.LoadFile('common/sets/commonSets.lua');
+
 local profile = {};
 
 local sets = {};
@@ -49,6 +51,8 @@ merge(sets, divineSets);
 
 merge(sets, resistWaterSets);
 merge(sets, resistIceSets);
+
+merge(sets, commonSets);
 
 local fastCast = 0;
 profile.Sets = sets;
@@ -231,6 +235,14 @@ profile.HandleCommand = function(args)
 
     if (cmd == 'harvest') then
         setLeveller.harvest(sets);
+    end
+
+    if (cmd == 'feesh') then
+        setLeveller.fish(sets);
+    end
+
+    if (cmd == 'BigFeesh') then
+        setLeveller.bigFish(sets);
     end
 
     if (cmd == 'practiceblu') then

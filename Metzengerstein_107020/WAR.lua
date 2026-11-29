@@ -10,6 +10,8 @@ local staffTable = gFunc.LoadFile('common/staffTable.lua');
 
 local idleSets      = gFunc.LoadFile('Metzengerstein_107020/sets/war/idle.lua');
 
+local commonSets = gFunc.LoadFile('common/sets/commonSets.lua');
+
 local profile = {};
 local sets = {
 };
@@ -23,6 +25,7 @@ local function merge(t1, t2)
 end
 
 merge(sets, idleSets);
+merge(sets, commonSets);
 
 profile.Sets = sets;
 
@@ -38,8 +41,12 @@ profile.OnLoad = function()
     AshitaCore:GetChatManager():QueueCommand(-1, '/alias /resist /lac fwd resist');
     AshitaCore:GetChatManager():QueueCommand(-1, '/alias /weather /lac fwd weather');
     AshitaCore:GetChatManager():QueueCommand(-1, '/alias /harvest /lac fwd harvest');
+    AshitaCore:GetChatManager():QueueCommand(-1, '/alias /feesh /lac fwd feesh');
+    AshitaCore:GetChatManager():QueueCommand(-1, '/alias /BigFeesh /lac fwd BigFeesh');
 
     AshitaCore:GetChatManager():QueueCommand(-1, '/bind H /harvest');
+    AshitaCore:GetChatManager():QueueCommand(-1, '/bind G /feesh');
+    AshitaCore:GetChatManager():QueueCommand(-1, '/bind ^G /BigFeesh');
 end
 
 profile.OnUnload = function()
@@ -67,6 +74,14 @@ profile.HandleCommand = function(args)
 
     if (cmd == 'harvest') then
         setLeveller.harvest(sets);
+    end
+
+    if (cmd == 'feesh') then
+        setLeveller.fish(sets);
+    end
+
+    if (cmd == 'BigFeesh') then
+        setLeveller.bigFish(sets);
     end
 end
 

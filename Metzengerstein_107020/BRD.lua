@@ -84,6 +84,14 @@ profile.HandleCommand = function(args)
         setLeveller.harvest(sets);
     end
 
+    if (cmd == 'feesh') then
+        setLeveller.fish(sets);
+    end
+
+    if (cmd == 'BigFeesh') then
+        setLeveller.bigFish(sets);
+    end
+
     if (cmd == 'practice') then
         practiceBRD.handleCommand(args);
     end
