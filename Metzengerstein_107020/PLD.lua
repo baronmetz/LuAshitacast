@@ -26,6 +26,8 @@ local devotionSets  = gFunc.LoadFile('Metzengerstein_107020/sets/pld/devotion.lu
 local resistWaterSets = gFunc.LoadFile('Metzengerstein_107020/sets/resists/water.lua')
 local resistIceSets = gFunc.LoadFile('Metzengerstein_107020/sets/resists/ice.lua')
 
+local commonSets = gFunc.LoadFile('common/sets/commonSets.lua');
+
 local profile = {};
 
 local sets = {
@@ -69,6 +71,8 @@ merge(sets, devotionSets);
 
 merge(sets, resistWaterSets);
 merge(sets, resistIceSets);
+
+merge(sets, commonSets);
 
 local fastCast = 0;
 profile.Sets = sets;
