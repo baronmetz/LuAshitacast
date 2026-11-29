@@ -6,7 +6,7 @@ local staffTable = {
     ['Thunder'] = 'Thunder Staff',
     ['Water'] = 'Water Staff',
     ['Light'] = 'Apollo\'s Staff',
-    ['Dark'] = 'Dark Staff'
+    ['Dark'] = 'Pluto\'s Staff'
 };
 
 return staffTable;
