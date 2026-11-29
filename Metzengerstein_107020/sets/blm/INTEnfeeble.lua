@@ -11,7 +11,7 @@ local INTEnfeeble = {
         Back = 'Red Cape +1',
         Waist = 'Shaman\'s Belt',
         Legs = 'Seer\'s Slacks +1',
-        Feet = 'Seer\'s Pumps +1',
+        Feet = 'Wizard\'s Sabots',
     },
     ['INTEnfeeble50'] = {
         Head = 'Seer\'s Crown +1',

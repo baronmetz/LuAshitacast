@@ -13,7 +13,7 @@ local ELM = {
         Back = 'Red Cape +1',
         Waist = 'Shaman\'s Belt',
         Legs = 'Seer\'s Slacks +1',
-        Feet = 'Seer\'s Pumps +1',
+        Feet = 'Wizard\'s Sabots',
     },
     ['ELM50'] = {
         Ammo = 'Sweet Sachet',
