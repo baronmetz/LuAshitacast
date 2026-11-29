@@ -1,6 +1,6 @@
 local rest = {
     ['Rest'] = {
-        Main = 'Dark Staff',
+        Main = 'Pluto\'s Staff',
         Neck = 'Beak Necklace +1',
         Ear1 = 'Antivenom Earring',
         Body = 'Errant Hpl.',
@@ -9,7 +9,7 @@ local rest = {
         Legs = 'Baron\'s Slops',
     },
     ['Rest70'] = {
-        Main = 'Dark Staff',
+        Main = 'Pluto\'s Staff',
         Ear1 = 'Antivenom Earring',
         Neck = 'Beak Necklace +1',
         Body = 'Seer\'s Tunic',
@@ -17,7 +17,7 @@ local rest = {
         Legs = 'Baron\'s Slops',
     },
     ['Rest60'] = {
-        Main = 'Dark Staff',
+        Main = 'Pluto\'s Staff',
         Ear1 = 'Antivenom Earring',
         Neck = 'Beak Necklace +1',
         Body = 'Seer\'s Tunic',

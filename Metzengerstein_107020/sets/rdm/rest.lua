@@ -1,13 +1,13 @@
 local rest = {
     ['Rest'] = {
-        Main = 'Dark Staff',
+        Main = 'Pluto\'s Staff',
         Neck = 'Beak Necklace +1',
         Ear2 = 'Antivenom Earring',
         Back = 'Invigorating Cape',
         Legs = 'Baron\'s Slops',
     },
     ['Rest60'] = {
-        Main = 'Dark Staff',
+        Main = 'Pluto\'s Staff',
         Neck = 'Beak Necklace +1',
         Ear2 = 'Antivenom Earring',
         Back = 'Invigorating Cape',
