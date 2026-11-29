@@ -32,7 +32,7 @@ local idle = {
         Feet = 'Seer\'s Pumps +1',
     },
     ['Idle40'] = {
-        Main = 'Rose Wand +1',
+        Main = 'Solid Wand',
         Head = 'Seer\'s Crown +1',
         Neck = 'Black Neckerchief',
         Ear1 = 'Morion Earring',

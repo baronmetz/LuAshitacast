@@ -31,7 +31,7 @@ local ELM = {
         Feet = 'Seer\'s Pumps +1',
     },
     ['ELM40'] = {
-        Main = 'Rose Wand +1',
+        Main = 'Solid Wand',
         Ammo = 'Sweet Sachet',
         Head = 'Seer\'s Crown +1',
         Neck = 'Black Neckerchief',
