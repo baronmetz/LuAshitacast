@@ -9,9 +9,9 @@ local staffTable = gFunc.LoadFile('common/staffTable.lua');
 local aketon = gFunc.LoadFile('common/aketoncheck.lua');
 local quoter = gFunc.LoadFile('common/quoter.lua');
 
-local idleSets      = gFunc.LoadFile('Metzengerstein_107020/sets/cor/idle.lua');
-local engagedSets   = gFunc.LoadFile('Metzengerstein_107020/sets/cor/engaged.lua');
-local restSets      = gFunc.LoadFile('Metzengerstein_107020/sets/cor/rest.lua');
+local idleSets      = gFunc.LoadFile('Hardmetz_164956/sets/cor/idle.lua');
+local engagedSets   = gFunc.LoadFile('Hardmetz_164956/sets/cor/engaged.lua');
+local restSets      = gFunc.LoadFile('Hardmetz_164956/sets/cor/rest.lua');
 
 local commonSets = gFunc.LoadFile('common/sets/commonSets.lua');
 

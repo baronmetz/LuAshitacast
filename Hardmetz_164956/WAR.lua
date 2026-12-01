@@ -8,7 +8,7 @@ local canCast = gFunc.LoadFile('common/canCast.lua');
 local aketon = gFunc.LoadFile('common/aketoncheck.lua');
 local staffTable = gFunc.LoadFile('common/staffTable.lua');
 
-local idleSets      = gFunc.LoadFile('Metzengerstein_107020/sets/war/idle.lua');
+local idleSets      = gFunc.LoadFile('Hardmetz_164956/sets/war/idle.lua');
 
 local commonSets = gFunc.LoadFile('common/sets/commonSets.lua');
 

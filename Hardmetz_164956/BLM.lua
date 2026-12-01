@@ -9,19 +9,19 @@ local aketon = gFunc.LoadFile('common/aketoncheck.lua');
 local staffTable = gFunc.LoadFile('common/staffTable.lua');
 local quoter = gFunc.LoadFile('common/quoter.lua');
 
-local idleSets = gFunc.LoadFile('Metzengerstein_107020/sets/blm/idle.lua');
-local restSets = gFunc.LoadFile('Metzengerstein_107020/sets/blm/rest.lua');
-local engagedSets = gFunc.LoadFile('Metzengerstein_107020/sets/blm/engaged.lua');
-local darkSets = gFunc.LoadFile('Metzengerstein_107020/sets/blm/dark.lua');
-local ELMSets = gFunc.LoadFile('Metzengerstein_107020/sets/blm/ELM.lua');
-local INTEnfeebleSets = gFunc.LoadFile('Metzengerstein_107020/sets/blm/INTEnfeeble.lua');
-local MNDEnfeebleSets = gFunc.LoadFile('Metzengerstein_107020/sets/blm/MNDEnfeeble.lua');
-local CureSets = gFunc.LoadFile('Metzengerstein_107020/sets/blm/cure.lua');
-local InterruptSets = gFunc.LoadFile('Metzengerstein_107020/sets/blm/interrupt.lua');
+local idleSets = gFunc.LoadFile('Hardmetz_164956/sets/blm/idle.lua');
+local restSets = gFunc.LoadFile('Hardmetz_164956/sets/blm/rest.lua');
+local engagedSets = gFunc.LoadFile('Hardmetz_164956/sets/blm/engaged.lua');
+local darkSets = gFunc.LoadFile('Hardmetz_164956/sets/blm/dark.lua');
+local ELMSets = gFunc.LoadFile('Hardmetz_164956/sets/blm/ELM.lua');
+local INTEnfeebleSets = gFunc.LoadFile('Hardmetz_164956/sets/blm/INTEnfeeble.lua');
+local MNDEnfeebleSets = gFunc.LoadFile('Hardmetz_164956/sets/blm/MNDEnfeeble.lua');
+local CureSets = gFunc.LoadFile('Hardmetz_164956/sets/blm/cure.lua');
+local InterruptSets = gFunc.LoadFile('Hardmetz_164956/sets/blm/interrupt.lua');
 
 local commonSets = gFunc.LoadFile('common/sets/commonSets.lua');
 
-local resistWaterSets = gFunc.LoadFile('Metzengerstein_107020/sets/resists/water.lua');
+local resistWaterSets = gFunc.LoadFile('Hardmetz_164956/sets/resists/water.lua');
 
 local currentSet = 'Idle';
 local profile = {};

@@ -10,20 +10,20 @@ local aketon = gFunc.LoadFile('common/aketoncheck.lua');
 local staffTable = gFunc.LoadFile('common/staffTable.lua');
 local quoter = gFunc.LoadFile('common/quoter.lua');
 
-local idleSets      = gFunc.LoadFile('Metzengerstein_107020/sets/blu/idle.lua');
-local restSets      = gFunc.LoadFile('Metzengerstein_107020/sets/blu/rest.lua');
-local MNDEnfeebleSets    = gFunc.LoadFile('Metzengerstein_107020/sets/blu/MNDEnfeeble.lua');
-local stoneskinSets = gFunc.LoadFile('Metzengerstein_107020/sets/blu/stoneskin.lua');
-local INTEnfeebleSets    = gFunc.LoadFile('Metzengerstein_107020/sets/blu/INTEnfeeble.lua');
-local ELMSets    = gFunc.LoadFile('Metzengerstein_107020/sets/blu/ELM.lua');
-local DarkSets    = gFunc.LoadFile('Metzengerstein_107020/sets/blu/dark.lua');
-local interruptSets = gFunc.LoadFile('Metzengerstein_107020/sets/blu/interrupt.lua');
-local engagedSets   = gFunc.LoadFile('Metzengerstein_107020/sets/blu/engaged.lua');
-local cureSets      = gFunc.LoadFile('Metzengerstein_107020/sets/blu/cure.lua');
-local divineSets    = gFunc.LoadFile('Metzengerstein_107020/sets/blu/divine.lua');
+local idleSets      = gFunc.LoadFile('Hardmetz_164956/sets/blu/idle.lua');
+local restSets      = gFunc.LoadFile('Hardmetz_164956/sets/blu/rest.lua');
+local MNDEnfeebleSets    = gFunc.LoadFile('Hardmetz_164956/sets/blu/MNDEnfeeble.lua');
+local stoneskinSets = gFunc.LoadFile('Hardmetz_164956/sets/blu/stoneskin.lua');
+local INTEnfeebleSets    = gFunc.LoadFile('Hardmetz_164956/sets/blu/INTEnfeeble.lua');
+local ELMSets    = gFunc.LoadFile('Hardmetz_164956/sets/blu/ELM.lua');
+local DarkSets    = gFunc.LoadFile('Hardmetz_164956/sets/blu/dark.lua');
+local interruptSets = gFunc.LoadFile('Hardmetz_164956/sets/blu/interrupt.lua');
+local engagedSets   = gFunc.LoadFile('Hardmetz_164956/sets/blu/engaged.lua');
+local cureSets      = gFunc.LoadFile('Hardmetz_164956/sets/blu/cure.lua');
+local divineSets    = gFunc.LoadFile('Hardmetz_164956/sets/blu/divine.lua');
 
-local resistWaterSets = gFunc.LoadFile('Metzengerstein_107020/sets/resists/water.lua');
-local resistIceSets = gFunc.LoadFile('Metzengerstein_107020/sets/resists/ice.lua');
+local resistWaterSets = gFunc.LoadFile('Hardmetz_164956/sets/resists/water.lua');
+local resistIceSets = gFunc.LoadFile('Hardmetz_164956/sets/resists/ice.lua');
 
 local commonSets = gFunc.LoadFile('common/sets/commonSets.lua');
 

@@ -10,13 +10,13 @@ local practiceBRD = gFunc.LoadFile('common/brd/practiceBRD.lua');
 local staffTable = gFunc.LoadFile('common/staffTable.lua');
 local quoter = gFunc.LoadFile('common/quoter.lua');
 
-local idleSets      = gFunc.LoadFile('Metzengerstein_107020/sets/brd/idle.lua');
-local restSets      = gFunc.LoadFile('Metzengerstein_107020/sets/brd/rest.lua');
-local engagedSets   = gFunc.LoadFile('Metzengerstein_107020/sets/brd/engaged.lua');
-local interruptSets = gFunc.LoadFile('Metzengerstein_107020/sets/brd/interrupt.lua');
-local instrumentSets = gFunc.LoadFile('Metzengerstein_107020/sets/brd/instruments.lua');
+local idleSets      = gFunc.LoadFile('Hardmetz_164956/sets/brd/idle.lua');
+local restSets      = gFunc.LoadFile('Hardmetz_164956/sets/brd/rest.lua');
+local engagedSets   = gFunc.LoadFile('Hardmetz_164956/sets/brd/engaged.lua');
+local interruptSets = gFunc.LoadFile('Hardmetz_164956/sets/brd/interrupt.lua');
+local instrumentSets = gFunc.LoadFile('Hardmetz_164956/sets/brd/instruments.lua');
 
-local resistWaterSets = gFunc.LoadFile('Metzengerstein_107020/sets/resists/water.lua');
+local resistWaterSets = gFunc.LoadFile('Hardmetz_164956/sets/resists/water.lua');
 
 local commonSets = gFunc.LoadFile('common/sets/commonSets.lua');
 

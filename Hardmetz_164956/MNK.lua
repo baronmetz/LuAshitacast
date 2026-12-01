@@ -9,12 +9,12 @@ local aketon = gFunc.LoadFile('common/aketoncheck.lua');
 local staffTable = gFunc.LoadFile('common/staffTable.lua');
 local quoter = gFunc.LoadFile('common/quoter.lua');
 
-local idleSets      = gFunc.LoadFile('Metzengerstein_107020/sets/mnk/idle.lua');
-local restSets      = gFunc.LoadFile('Metzengerstein_107020/sets/mnk/rest.lua');
-local engagedSets   = gFunc.LoadFile('Metzengerstein_107020/sets/mnk/engaged.lua');
+local idleSets      = gFunc.LoadFile('Hardmetz_164956/sets/mnk/idle.lua');
+local restSets      = gFunc.LoadFile('Hardmetz_164956/sets/mnk/rest.lua');
+local engagedSets   = gFunc.LoadFile('Hardmetz_164956/sets/mnk/engaged.lua');
 
-local resistWaterSets = gFunc.LoadFile('Metzengerstein_107020/sets/resists/water.lua')
-local resistIceSets = gFunc.LoadFile('Metzengerstein_107020/sets/resists/ice.lua')
+local resistWaterSets = gFunc.LoadFile('Hardmetz_164956/sets/resists/water.lua')
+local resistIceSets = gFunc.LoadFile('Hardmetz_164956/sets/resists/ice.lua')
 
 local commonSets = gFunc.LoadFile('common/sets/commonSets.lua');
 
