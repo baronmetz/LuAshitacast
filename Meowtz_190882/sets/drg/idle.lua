@@ -1,0 +1,32 @@
+local idle = {
+    ['Idle'] = {
+        Main = 'Flame Sword',
+        Head = 'Lizard Helm +1',
+        Neck = 'Justice Badge',
+        Ear1 = 'Bone Earring +1',
+        Ear2 = 'Bone Earring +1',
+        Body = 'Fine Jerkin',
+        Hands = 'Lizard Gloves',
+        Ring1 = 'Courage Ring +1',
+        Ring2 = 'Courage Ring +1',
+        Back = 'Rabbit Mantle +1',
+        Waist = 'Warrior\'s Belt +1',
+        Legs = 'Lizard Trousers',
+        Feet = 'Kingdom Boots',
+    },
+    ['Idle10'] = {
+        Main = 'Bronze Spear +1',
+        Ammo = 'Wooden Arrow',
+        Head = 'Faceguard',
+        Neck = 'Justice Badge',
+        Body = 'Solid Mail',
+        Hands = 'Ryl.Ftm. Gloves',
+        Ring1 = 'San d\'Orian Ring',
+        Ring2 = 'Windurstian Ring',
+        Back = 'Rabbit Mantle +1',
+        Legs = 'Lth. Trousers +1',
+        Feet = 'Ryl.Ftm. Boots',
+    },
+};
+
+return idle;
