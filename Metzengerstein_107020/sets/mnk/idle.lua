@@ -1,15 +1,17 @@
 local idle = {
     ['Idle'] = {
-        Main = 'Fsd. Baghnakhs',
+        Main = 'San d\'Orian Cesti',
         Head = 'Cmp. Eye Circlet',
         Neck = 'Justice Badge',
+        Ear1 = 'Bone earring +1',
+        Ear2 = 'Bone earring +1',
         Body = 'Power Gi',
-        Hands = 'Dream Mittens +1',
-        Ring1 = 'Windurstian Ring',
-        Ring2 = 'San d\'Orian Ring',
+        Hands = 'Scentless Armlets',
+        Ring1 = 'Courage Ring +1',
+        Ring2 = 'Courage Ring +1',
         Back = 'Rabbit Mantle +1',
-        Waist = 'Blood Stone',
-        Legs = 'Linen Slops',
+        Waist = 'Warrior\'s Belt +1',
+        Legs = 'Bone Subligar +1',
         Feet = 'Dream Boots +1',
     },
 };

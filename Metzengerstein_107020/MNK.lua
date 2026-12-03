@@ -21,32 +21,6 @@ local commonSets = gFunc.LoadFile('common/sets/commonSets.lua');
 local profile = {};
 
 local sets = {
-    ['Idle'] = {
-        Main = 'Fsd. Baghnakhs',
-        Head = 'Cmp. Eye Circlet',
-        Neck = 'Justice Badge',
-        Body = 'Power Gi',
-        Hands = 'Dream Mittens +1',
-        Ring1 = 'Windurstian Ring',
-        Ring2 = 'San d\'Orian Ring',
-        Back = 'Rabbit Mantle +1',
-        Waist = 'Blood Stone',
-        Legs = 'Linen Slops',
-        Feet = 'Dream Boots +1',
-    },
-    ['Engaged'] = {
-        Main = 'Fsd. Baghnakhs',
-        Head = 'Cmp. Eye Circlet',
-        Neck = 'Justice Badge',
-        Body = 'Power Gi',
-        Hands = 'Dream Mittens +1',
-        Ring1 = 'Windurstian Ring',
-        Ring2 = 'San d\'Orian Ring',
-        Back = 'Rabbit Mantle +1',
-        Waist = 'Blood Stone',
-        Legs = 'Linen Slops',
-        Feet = 'Dream Boots +1',
-    },
 };
 
 local function merge(t1, t2)
