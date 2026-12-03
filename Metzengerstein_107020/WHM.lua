@@ -188,6 +188,7 @@ profile.HandleDefault = function()
     local player = gData.GetPlayer();
     if (player.Status == 'Engaged') then
         setLeveller.equipLevelSet(player, 'Engaged', sets);
+        local mpPercent = (player.MP / player.MaxMP) * 100;
     elseif (player.Status == 'Resting') then
         setLeveller.equipLevelSet(player, 'Rest', sets);
     else

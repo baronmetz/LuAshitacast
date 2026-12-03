@@ -18,6 +18,7 @@ local INTEnfeebleSets = gFunc.LoadFile('Metzengerstein_107020/sets/blm/INTEnfeeb
 local MNDEnfeebleSets = gFunc.LoadFile('Metzengerstein_107020/sets/blm/MNDEnfeeble.lua');
 local CureSets = gFunc.LoadFile('Metzengerstein_107020/sets/blm/cure.lua');
 local InterruptSets = gFunc.LoadFile('Metzengerstein_107020/sets/blm/interrupt.lua');
+local FastCastSets = gFunc.LoadFile('Metzengerstein_107020/sets/blm/fastcast.lua');
 
 local commonSets = gFunc.LoadFile('common/sets/commonSets.lua');
 
@@ -48,6 +49,7 @@ merge(sets, INTEnfeebleSets);
 merge(sets, MNDEnfeebleSets);
 merge(sets, CureSets);
 merge(sets, InterruptSets);
+merge(sets, FastCastSets);
 
 merge(sets, commonSets);
 
