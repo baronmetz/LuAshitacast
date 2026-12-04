@@ -28,6 +28,7 @@ local avatars = {
         Hands = 'Carbuncle Mitts',
     },
     ['Carbuncle20'] = {
+        Head = 'Shep. Bonnet',
         Hands = 'Carbuncle Mitts',
     },
 
@@ -54,6 +55,7 @@ local avatars = {
         Head = 'Shep. Bonnet',
     },
     ['Ifrit20'] = {
+        Head = 'Shep. Bonnet',
     },
 
     ['Shiva'] = {
@@ -79,6 +81,7 @@ local avatars = {
         Head = 'Shep. Bonnet',
     },
     ['Shiva20'] = {
+        Head = 'Shep. Bonnet',
     },
 
     ['Garuda'] = {
@@ -104,6 +107,7 @@ local avatars = {
         Head = 'Shep. Bonnet',
     },
     ['Garuda20'] = {
+        Head = 'Shep. Bonnet',
     },
 
     ['Titan'] = {
@@ -129,6 +133,7 @@ local avatars = {
         Head = 'Shep. Bonnet',
     },
     ['Titan20'] = {
+        Head = 'Shep. Bonnet',
     },
 
     ['Ramuh'] = {
@@ -154,6 +159,7 @@ local avatars = {
         Head = 'Shep. Bonnet',
     },
     ['Ramuh20'] = {
+        Head = 'Shep. Bonnet',
     },
 
     ['Leviathan'] = {
@@ -179,6 +185,7 @@ local avatars = {
         Head = 'Shep. Bonnet',
     },
     ['Leviathan20'] = {
+        Head = 'Shep. Bonnet',
     },
 
     ['Diabolos'] = {
@@ -204,6 +211,7 @@ local avatars = {
         Head = 'Shep. Bonnet',
     },
     ['Diabolos20'] = {
+        Head = 'Shep. Bonnet',
     },
     ['Fenrir'] = {
         Head = 'Shep. Bonnet',
@@ -228,6 +236,7 @@ local avatars = {
         Head = 'Shep. Bonnet',
     },
     ['Fenrir20'] = {
+        Head = 'Shep. Bonnet',
     },
 };
 
