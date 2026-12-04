@@ -5,12 +5,12 @@ local idle = {
         Neck = 'Justice Badge',
         Body = 'Solid Mail',
         Hands = 'Ryl.Ftm. Gloves',
-        Ring1 = 'San d\'Orian Ring',
-        Ring2 = 'Windurstian Ring',
+        Ring1 = 'Courage Ring +1',
+        Ring2 = 'Courage Ring +1',
         Back = 'Rabbit Mantle +1',
         Waist = 'Blood Stone',
         Legs = 'Linen Slops',
-        Feet = 'Ryl.Ftm. Boots',
+        Feet = 'Kingdom Boots',
     },
     -- Add Idle60, Idle50, etc. here later when you get better gear
 };
