@@ -1,7 +1,7 @@
 local interrupt = {
     ['Interrupt'] = {
     },
-    ['Interrupt70'] - {
+    ['Interrupt70'] = {
     },
     ['Interrupt60'] = {
     },
