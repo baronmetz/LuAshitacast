@@ -8,45 +8,24 @@ local aketon = gFunc.LoadFile('common/aketoncheck.lua');
 local staffTable = gFunc.LoadFile('common/staffTable.lua');
 local quoter = gFunc.LoadFile('common/quoter.lua');
 
+local idleSets      = gFunc.LoadFile('Metzengerstein_107020/sets/nin/idle.lua');
+local restSets      = gFunc.LoadFile('Metzengerstein_107020/sets/nin/rest.lua');
+local MNDEnfeebleSets    = gFunc.LoadFile('Metzengerstein_107020/sets/nin/MNDEnfeeble.lua');
+local stoneskinSets = gFunc.LoadFile('Metzengerstein_107020/sets/nin/stoneskin.lua');
+local INTEnfeebleSets    = gFunc.LoadFile('Metzengerstein_107020/sets/nin/INTEnfeeble.lua');
+local ELMSets    = gFunc.LoadFile('Metzengerstein_107020/sets/nin/ELM.lua');
+local DarkSets    = gFunc.LoadFile('Metzengerstein_107020/sets/nin/Dark.lua');
+local interruptSets = gFunc.LoadFile('Metzengerstein_107020/sets/nin/interrupt.lua');
+local engagedSets   = gFunc.LoadFile('Metzengerstein_107020/sets/nin/engaged.lua');
+local cureSets      = gFunc.LoadFile('Metzengerstein_107020/sets/nin/cure.lua');
+local fastCastSets     = gFunc.LoadFile('Metzengerstein_107020/sets/nin/fastCast.lua');
+local divineSets    = gFunc.LoadFile('Metzengerstein_107020/sets/nin/divine.lua');
+
 local commonSets = gFunc.LoadFile('common/sets/commonSets.lua');
 
 local profile = {};
 
 local sets = {
-    ['Idle'] = {
-        Main = 'Flame Sword',
-        Sub = 'Decurion\'s Dagger',
-        Range = 'Self Bow +1',
-        Head = 'Lizard Helm +1',
-        Neck = 'Bloodbead Amulet',
-        Ear1 = 'Beetle Earring +1',
-        Ear2 = 'Beetle Earring +1',
-        Body = 'Fine Jerkin',
-        Hands = 'Ryl.Ftm. Gloves',
-        Ring1 = 'Courage Ring +1',
-        Ring2 = 'Courage Ring +1',
-        Back = 'Rabbit Mantle +1',
-        Waist = 'Warrior\'s Belt +1',
-        Legs = 'Lizard Trousers',
-        Feet = 'Lizard Ledelsens',
-    },
-    ['Idle20'] = {
-        Main = 'Flame Sword',
-        Sub = 'Decurion\'s Dagger',
-        Range = 'Self Bow +1',
-        Head = 'Lizard Helm +1',
-        Neck = 'Bloodbead Amulet',
-        Ear1 = 'Bone Earring +1',
-        Ear2 = 'Bone Earring +1',
-        Body = 'Fine Jerkin',
-        Hands = 'Lizard Gloves',
-        Ring1 = 'Courage Ring +1',
-        Ring2 = 'Courage Ring +1',
-        Back = 'Rabbit Mantle +1',
-        Waist = 'Warrior\'s Belt +1',
-        Legs = 'Lizard Trousers',
-        Feet = 'Lizard Ledelsens',
-    },
 };
 profile.Sets = sets;
 
@@ -60,6 +39,19 @@ local function merge(t1, t2)
 end
 
 merge(sets, commonSets);
+
+merge(sets, idleSets);
+merge(sets, engagedSets);
+merge(sets, restSets);
+merge(sets, MNDEnfeebleSets);
+merge(sets, stoneskinSets);
+merge(sets, INTEnfeebleSets);
+merge(sets, ELMSets);
+merge(sets, DarkSets);
+merge(sets, interruptSets);
+merge(sets, cureSets);
+merge(sets, fastCastSets);
+merge(sets, divineSets);
 
 local fastCast = 0;
 
