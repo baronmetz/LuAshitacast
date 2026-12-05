@@ -1,5 +1,6 @@
 local divine = {
     ['Divine'] = {
+        Ring1 = 'San d\'Orian Ring',
     },
     ['Divine70'] = {
     },

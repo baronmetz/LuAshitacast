@@ -1,5 +1,6 @@
 local dark = {
     ['Dark'] = {
+        Ring1 = 'Windurstian Ring',
     },
     ['Dark70'] = {
     },

@@ -1,5 +1,6 @@
 local INTEnfeeble = {
     ['INTEnfeeble'] = {
+        Ring1 = 'Windurstian Ring',
     },
     ['INTEnfeeble70'] = {
     },

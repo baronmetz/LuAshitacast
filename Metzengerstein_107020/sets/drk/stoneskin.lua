@@ -1,5 +1,6 @@
 local stoneskin = {
     ['Stoneskin'] = {
+        Ring1 = 'San d\'Orian Ring',
     },
     ['Stoneskin70'] = {
     },

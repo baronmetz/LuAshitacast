@@ -1,5 +1,6 @@
 local cure = {
     ['Cure'] = {
+        Ring1 = 'San d\'Orian Ring',
     },
     ['Cure70'] = {
     },

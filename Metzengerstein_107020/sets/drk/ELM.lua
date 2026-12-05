@@ -1,5 +1,6 @@
 local maxint = {
     ['ELM'] = {
+        Ring1 = 'Windurstian Ring',
     },
     ['ELM70'] = {
     },

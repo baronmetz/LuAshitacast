@@ -1,5 +1,6 @@
 local MNDEnfeeble = {
     ['MNDEnfeeble'] = {
+        Ring1 = 'San d\'Orian Ring',
     },
     ['MNDEnfeeble70'] = {
     },
