@@ -20,6 +20,7 @@ local engagedSets   = gFunc.LoadFile('Metzengerstein_107020/sets/nin/engaged.lua
 local cureSets      = gFunc.LoadFile('Metzengerstein_107020/sets/nin/cure.lua');
 local fastCastSets     = gFunc.LoadFile('Metzengerstein_107020/sets/nin/fastCast.lua');
 local divineSets    = gFunc.LoadFile('Metzengerstein_107020/sets/nin/divine.lua');
+local ninSets    = gFunc.LoadFile('Metzengerstein_107020/sets/nin/ninjutsu.lua');
 
 local commonSets = gFunc.LoadFile('common/sets/commonSets.lua');
 
@@ -52,6 +53,7 @@ merge(sets, interruptSets);
 merge(sets, cureSets);
 merge(sets, fastCastSets);
 merge(sets, divineSets);
+merge(sets, ninSets);
 
 local fastCast = 0;
 
@@ -166,6 +168,10 @@ profile.HandleMidcast = function()
         else
             setLeveller.equipLevelSet(player, 'ELM', sets);
         end
+    elseif (action.Skill == 'Ninjutsu') then
+        setLeveller.equipItem('Main', staffTable[action.Element]);
+        setLeveller.equipItem('Sub', 'Raptor Strap +1');
+        setLeveller.equipLevelSet(player, 'Ninjutsu', sets);
     elseif (action.Skill == 'Dark Magic') then
         setLeveller.equipItem('Main', staffTable['Dark']);
         setLeveller.equipItem('Sub', 'Raptor Strap +1');
