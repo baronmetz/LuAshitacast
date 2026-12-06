@@ -1,7 +1,7 @@
 local idle = {
     ['Idle'] = {
         Main = 'Flame Sword',
-        Sub = 'Decurion\'s Dagger',
+        Sub = 'Federation Knife',
         Range = 'Self Bow +1',
         Head = 'Kingdom Bandana',
         Neck = 'Spike Necklace',
@@ -13,7 +13,7 @@ local idle = {
         Ring2 = 'Courage Ring +1',
         Back = 'Dhalmel Mantle +1',
         Waist = 'Warrior\'s Belt +1',
-        Legs = 'Bone Subligar +1',
+        Legs = 'Republic Subligar',
         Feet = 'Kingdom Boots',
     },
     ['Idle70'] = {

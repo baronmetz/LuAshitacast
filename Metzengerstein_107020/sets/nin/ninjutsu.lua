@@ -15,4 +15,4 @@ local ninjutsu = {
     },
 };
 
-return Ninjutsu;
+return ninjutsu;
