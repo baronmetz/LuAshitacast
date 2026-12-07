@@ -121,17 +121,14 @@ profile.OnLoad = function()
     AshitaCore:GetChatManager():QueueCommand(-1, '/alias /practiceSMN /lac fwd practicesmn')
     AshitaCore:GetChatManager():QueueCommand(-1, '/alias /harvest /lac fwd harvest');
     AshitaCore:GetChatManager():QueueCommand(-1, '/alias /feesh /lac fwd feesh');
-    AshitaCore:GetChatManager():QueueCommand(-1, '/alias /BigFeesh /lac fwd BigFeesh');
 
     AshitaCore:GetChatManager():QueueCommand(-1, '/bind H /harvest');
     AshitaCore:GetChatManager():QueueCommand(-1, '/bind G /feesh');
-    AshitaCore:GetChatManager():QueueCommand(-1, '/bind ^G /BigFeesh');
 end
 
 profile.OnUnload = function()
     AshitaCore:GetChatManager():QueueCommand(-1, '/unbind H');
     AshitaCore:GetChatManager():QueueCommand(-1, '/unbind G');
-    AshitaCore:GetChatManager():QueueCommand(-1, '/unbind ^G');
 end
 
 profile.HandleCommand = function(args)
@@ -179,10 +176,6 @@ profile.HandleCommand = function(args)
 
     if (cmd == 'feesh') then
         setLeveller.fish(sets);
-    end
-
-    if (cmd == 'BigFeesh') then
-        setLeveller.bigFish(sets);
     end
 end
 

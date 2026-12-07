@@ -7,15 +7,6 @@ local commonSets = {
     },
     ['Fish'] = {
         Range = 'Halcyon Rod',
-        Ammo = 'Insect Ball',
-        Body = 'Fsh. Tunica',
-        Hands = 'Fsh. Gloves',
-        Legs = 'Fisherman\'s Hose',
-        Feet = 'Fisherman\'s Boots',
-    },
-    ['BigFish'] = {
-        Range = 'Halcyon Rod',
-        Ammo = 'Shell Bug',
         Body = 'Fsh. Tunica',
         Hands = 'Fsh. Gloves',
         Legs = 'Fisherman\'s Hose',

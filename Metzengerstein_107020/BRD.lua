@@ -51,9 +51,9 @@ profile.OnLoad = function()
     AshitaCore:GetChatManager():QueueCommand(-1, '/alias /synth /lac fwd synth');
     AshitaCore:GetChatManager():QueueCommand(-1, '/alias /resist /lac fwd resist');
     AshitaCore:GetChatManager():QueueCommand(-1, '/alias /weather /lac fwd weather');
-    AshitaCore:GetChatManager():QueueCommand(-1, '/alias /harvest /lac fwd harvest');
 
     AshitaCore:GetChatManager():QueueCommand(-1, '/bind H /harvest');
+    AshitaCore:GetChatManager():QueueCommand(-1, '/bind G /feesh');
 
     AshitaCore:GetChatManager():QueueCommand(-1, '/alias /practice /lac fwd practice')
 end
@@ -61,7 +61,6 @@ end
 profile.OnUnload = function()
     AshitaCore:GetChatManager():QueueCommand(-1, '/unbind H');
     AshitaCore:GetChatManager():QueueCommand(-1, '/unbind G');
-    AshitaCore:GetChatManager():QueueCommand(-1, '/unbind ^G');
 end
 
 profile.HandleCommand = function(args)
@@ -86,10 +85,6 @@ profile.HandleCommand = function(args)
 
     if (cmd == 'feesh') then
         setLeveller.fish(sets);
-    end
-
-    if (cmd == 'BigFeesh') then
-        setLeveller.bigFish(sets);
     end
 
     if (cmd == 'practice') then
