@@ -1,6 +1,16 @@
 local idle = {
     ['Idle'] = {
-        -- Stub: fill with BST idle gear
+        Main = 'Brass Axe +1',
+        Sub = 'Aspis +1',
+        Range = 'Self Bow +1',
+        Head = 'Ryl.Ftm. Bandana',
+        Neck = 'Justice Badge',
+        Body = 'Solid Mail',
+        Hands = 'Ryl.Ftm. Gloves',
+        Ring1 = 'Courage Ring +1',
+        Ring2 = 'Courage Ring +1',
+        Legs = 'Lth. Trousers +1',
+        Feet = 'Ryl.Ftm. Boots',
     },
 };
 
