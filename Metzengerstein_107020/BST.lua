@@ -14,6 +14,7 @@ local restSets      = gFunc.LoadFile('Metzengerstein_107020/sets/bst/rest.lua');
 local engagedSets   = gFunc.LoadFile('Metzengerstein_107020/sets/bst/engaged.lua');
 local rewardSets    = gFunc.LoadFile('Metzengerstein_107020/sets/bst/reward.lua');
 local petSets       = gFunc.LoadFile('Metzengerstein_107020/sets/bst/pet.lua');
+local charmSets     = gFunc.LoadFile('Metzengerstein_107020/sets/bst/charm.lua');
 
 local resistWaterSets = gFunc.LoadFile('Metzengerstein_107020/sets/resists/water.lua')
 local resistIceSets = gFunc.LoadFile('Metzengerstein_107020/sets/resists/ice.lua')
@@ -36,6 +37,7 @@ merge(sets, engagedSets);
 merge(sets, restSets);
 merge(sets, rewardSets);
 merge(sets, petSets);
+merge(sets, charmSets);
 
 merge(sets, resistWaterSets);
 merge(sets, resistIceSets);
@@ -202,7 +204,7 @@ profile.HandleMidcast = function()
     local delay = delayCalculator.calculateDelay(action, fastCast);
     setLeveller.equipInterimLevelSet(player, 'Interrupt', sets, delay);
 
-    -- Stub: add BST-specific midcast logic (e.g. Reward, pet skills) later
+    -- Stub: add BST-specific midcast logic (e.g. Reward, Charm, pet skills) later
 end
 
 profile.HandlePreshot = function()
