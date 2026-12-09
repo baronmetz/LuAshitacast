@@ -21,6 +21,7 @@ local pools = {
     gFunc.LoadFile('common/quotes/SAM.lua'),
     gFunc.LoadFile('common/quotes/WAR.lua'),
     gFunc.LoadFile('common/quotes/WHM.lua'),
+    gFunc.LoadFile('common/quotes/BST.lua'),
 }
 
 local function findLine(actionName)
