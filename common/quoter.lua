@@ -10,6 +10,7 @@ local pools = {
     gFunc.LoadFile('common/quotes/Polearm.lua'),
     gFunc.LoadFile('common/quotes/Scythe.lua'),
     gFunc.LoadFile('common/quotes/Sword.lua'),
+    gFunc.LoadFile('common/quotes/Axe.lua'),
     gFunc.LoadFile('common/quotes/BLM.lua'),
     gFunc.LoadFile('common/quotes/BLU.lua'),
     gFunc.LoadFile('common/quotes/COR.lua'),
