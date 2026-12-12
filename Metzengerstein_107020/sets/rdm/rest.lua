@@ -4,6 +4,7 @@ local rest = {
         Neck = 'Beak Necklace +1',
         Ear2 = 'Antivenom Earring',
         Back = 'Invigorating Cape',
+        Waist = 'Hierarch Belt',
         Legs = 'Baron\'s Slops',
     },
     ['Rest60'] = {

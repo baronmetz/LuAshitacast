@@ -1,6 +1,6 @@
 local idle = {
     ['Idle'] = {
-        Main = 'Tachi',
+        Main = 'Uchigatana +1',
         Range = 'Self Bow +1',
         Head = 'Ryl.Ftm. Bandana',
         Neck = 'Justice Badge',
