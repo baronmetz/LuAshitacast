@@ -41,7 +41,7 @@ local cure = {
         Neck = 'Justice Badge',
         Body = 'Baron\'s Saio',
         Ring1 = 'San d\'Orian Ring',
-    }
+    },
 };
 
 return cure;
