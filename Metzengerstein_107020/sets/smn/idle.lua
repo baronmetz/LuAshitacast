@@ -1,6 +1,6 @@
 local idle = {
     ['Idle'] = {
-        Main = 'Solid Wand',
+        Main = 'Dragon Staff',
         Head = 'Seer\'s Crown +1',
         Neck = 'Black Neckerchief',
         Ear1 = 'Morion Earring',
@@ -8,14 +8,14 @@ local idle = {
         Body = 'Seer\'s Tunic',
         Hands = 'Seer\'s Mitts +1',
         Ring1 = 'Tamas Ring',
-        Ring2 = 'Windurstian Ring',
-        Back = 'Black Cape +1',
+        Ring2 = 'Wisdom Ring',
+        Back = 'Red Cape +1',
         Waist = 'Shaman\'s Belt',
         Legs = 'Seer\'s Slacks +1',
         Feet = 'Seer\'s Pumps +1',
     },
     ['Idle40'] = {
-        Main = 'Solid Wand',
+        Main = 'Dragon Staff',
         Head = 'Seer\'s Crown +1',
         Neck = 'Black Neckerchief',
         Ear1 = 'Morion Earring',
