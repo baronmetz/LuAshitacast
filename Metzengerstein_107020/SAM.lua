@@ -10,6 +10,7 @@ local staffTable = gFunc.LoadFile('common/staffTable.lua');
 local quoter = gFunc.LoadFile('common/quoter.lua');
 
 local idleSets      = gFunc.LoadFile('Metzengerstein_107020/sets/sam/idle.lua');
+local engagedSets   = gFunc.LoadFile('Metzengerstein_107020/sets/sam/engaged.lua');
 
 local commonSets = gFunc.LoadFile('common/sets/commonSets.lua');
 
@@ -26,6 +27,7 @@ local function merge(t1, t2)
 end
 
 merge(sets, idleSets);
+merge(sets, engagedSets);
 
 merge(sets, commonSets);
 
