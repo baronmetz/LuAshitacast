@@ -1,9 +1,8 @@
 local ELM = {
     ['ELM'] = {
-        Main = 'Rose Wand +1',
         Ammo = 'Sweet Sachet',
         Head = 'Seer\'s Crown +1',
-        Neck = 'Black Neckerchief',
+        Neck = 'Checkered Scarf',
         Ear1 = 'Morion Earring',
         Ear2 = 'Morion Earring',
         Body = 'Seer\'s Tunic',
@@ -16,10 +15,9 @@ local ELM = {
         Feet = 'Wizard\'s Sabots',
     },
     ['ELM60'] = {
-        Main = 'Rose Wand +1',
         Ammo = 'Sweet Sachet',
         Head = 'Seer\'s Crown +1',
-        Neck = 'Black Neckerchief',
+        Neck = 'Checkered Scarf',
         Ear1 = 'Morion Earring',
         Ear2 = 'Morion Earring',
         Body = 'Seer\'s Tunic',
@@ -44,7 +42,7 @@ local ELM = {
         Back = 'Red Cape +1',
         Waist = 'Shaman\'s Belt',
         Legs = 'Seer\'s Slacks +1',
-        Feet = 'Seer\'s Pumps +1',
+        Feet = 'Wizard\'s Sabots',
     },
     ['ELM40'] = {
         Main = 'Solid Wand',

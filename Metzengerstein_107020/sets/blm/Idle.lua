@@ -32,7 +32,6 @@ local idle = {
         Feet = 'Wizard\'s Sabots',
     },
     ['Idle50'] = {
-        Main = 'Earth Staff',
         Ammo = 'Sweet Sachet',
         Head = 'Seer\'s Crown +1',
         Neck = 'Beak Necklace +1',
@@ -45,7 +44,7 @@ local idle = {
         Back = 'Red Cape +1',
         Waist = 'Shaman\'s Belt',
         Legs = 'Seer\'s Slacks +1',
-        Feet = 'Seer\'s Pumps +1',
+        Feet = 'Wizard\'s Sabots',
     },
     ['Idle40'] = {
         Main = 'Solid Wand',
