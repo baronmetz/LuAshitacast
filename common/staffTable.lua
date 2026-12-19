@@ -1,5 +1,5 @@
 local staffTable = {
-    ['Fire'] = 'Fire Staff',
+    ['Fire'] = 'Vulcan Staff',
     ['Ice'] = 'Aquilo\'s Staff',
     ['Wind'] = 'Auster\'s Staff',
     ['Earth'] = 'Earth Staff',
