@@ -8,6 +8,7 @@ local canCast = gFunc.LoadFile('common/canCast.lua');
 local aketon = gFunc.LoadFile('common/aketoncheck.lua');
 local staffTable = gFunc.LoadFile('common/staffTable.lua');
 local quoter = gFunc.LoadFile('common/quoter.lua');
+local wepSkill = gFunc.LoadFile('common/WepSkill.lua');
 
 local idleSets      = gFunc.LoadFile('Metzengerstein_107020/sets/bst/idle.lua');
 local restSets      = gFunc.LoadFile('Metzengerstein_107020/sets/bst/rest.lua');
@@ -108,6 +109,7 @@ profile.OnLoad = function()
     AshitaCore:GetChatManager():QueueCommand(-1, '/alias /weather /lac fwd weather');
     AshitaCore:GetChatManager():QueueCommand(-1, '/alias /harvest /lac fwd harvest');
     AshitaCore:GetChatManager():QueueCommand(-1, '/alias /feesh /lac fwd feesh');
+    AshitaCore:GetChatManager():QueueCommand(-1, '/alias /WepSkill /lac fwd wepskill');
 
     AshitaCore:GetChatManager():QueueCommand(-1, '/bind H /harvest');
     AshitaCore:GetChatManager():QueueCommand(-1, '/bind G /feesh');
@@ -158,6 +160,10 @@ profile.HandleCommand = function(args)
 
     if (cmd == 'feesh') then
         setLeveller.fish(sets);
+    end
+
+    if (cmd == 'wepskill') then
+        wepSkill.use(args[2]);
     end
 end
 
