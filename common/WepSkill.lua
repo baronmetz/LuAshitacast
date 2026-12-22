@@ -1,6 +1,6 @@
 local wepSkill = {}
 
--- Ordered by skill-level unlock on HorizonXI. Includes common + quest/relic where relevant.
+-- Ordered by skill-level unlock on HorizonXI.
 local skillMaps = {
     ['Axe'] = {
         'Raging Axe',
@@ -12,6 +12,17 @@ local skillMaps = {
         'Calamity',
         'Mistral Axe',
         'Decimation',
+    },
+    ['Great Axe'] = {
+        'Shield Break',
+        'Iron Tempest',
+        'Sturmwind',
+        'Armor Break',
+        'Keen Edge',
+        'Weapon Break',
+        'Raging Rush',
+        'Full Break',
+        'Steel Cyclone',
     },
     ['Scythe'] = {
         'Slice',
@@ -36,6 +47,17 @@ local skillMaps = {
         'Vorpal Blade',
         'Swift Blade',
         'Savage Blade',
+    },
+    ['Great Sword'] = {
+        'Hard Slash',
+        'Power Slash',
+        'Frostbite',
+        'Freezebite',
+        'Shockwave',
+        'Crescent Moon',
+        'Sickle Moon',
+        'Spinning Slash',
+        'Ground Strike',
     },
     ['Club'] = {
         'Shining Strike',
@@ -72,6 +94,39 @@ local skillMaps = {
         'Shark Bite',
         'Evisceration',
     },
+    ['Polearm'] = {
+        'Double Thrust',
+        'Thunder Thrust',
+        'Raiden Thrust',
+        'Leg Sweep',
+        'Penta Thrust',
+        'Vorpal Thrust',
+        'Skewer',
+        'Wheeling Thrust',
+        'Impulse Drive',
+    },
+    ['Katana'] = {
+        'Blade: Rin',
+        'Blade: Retsu',
+        'Blade: Teki',
+        'Blade: To',
+        'Blade: Chi',
+        'Blade: Ei',
+        'Blade: Jin',
+        'Blade: Ten',
+        'Blade: Ku',
+    },
+    ['Great Katana'] = {
+        'Tachi: Enpi',
+        'Tachi: Hobaku',
+        'Tachi: Goten',
+        'Tachi: Kagero',
+        'Tachi: Jinpu',
+        'Tachi: Koki',
+        'Tachi: Yukikaze',
+        'Tachi: Gekko',
+        'Tachi: Kasha',
+    },
     ['Hand-to-Hand'] = {
         'Combo',
         'Shoulder Tackle',
@@ -85,78 +140,19 @@ local skillMaps = {
     },
 }
 
--- Explicit name -> skill type. Case-insensitive. Add more as needed.
+-- Explicit name -> skill type. Case-insensitive. Partial matching is used as fallback.
 local nameToSkill = {
-    -- Daggers (examples from your sets + common)
+    -- (Previous explicit entries can stay; partial matching covers most cases.)
+    -- Add highly ambiguous ones here if needed.
     ['kingdom dagger'] = 'Dagger',
     ['federation knife'] = 'Dagger',
-    ['federation kukri'] = 'Dagger',
-    ['bone knife'] = 'Dagger',
     ['bone knife +1'] = 'Dagger',
     ['corrosive baselard'] = 'Dagger',
-    ['decurion\'s dagger'] = 'Dagger',
-    ['small sword'] = 'Dagger', -- some low-level "swords" are actually daggers
-    ['bronze dagger'] = 'Dagger',
-    ['brass dagger'] = 'Dagger',
-    ['baselard'] = 'Dagger',
-    ['kukri'] = 'Dagger',
-
-    -- Staves
     ['earth staff'] = 'Staff',
     ['dragon staff'] = 'Staff',
-    ['yew wand +1'] = 'Club', -- wands are clubs
-    ['solid wand'] = 'Club',
-    ['rose wand +1'] = 'Club',
-    ['holly staff'] = 'Staff',
-    ['ash staff'] = 'Staff',
-    ['oak staff'] = 'Staff',
-    ['elm staff'] = 'Staff',
-    ['fire staff'] = 'Staff',
-    ['water staff'] = 'Staff',
-    ['wind staff'] = 'Staff',
-    ['ice staff'] = 'Staff',
-    ['thunder staff'] = 'Staff',
-    ['light staff'] = 'Staff',
-    ['dark staff'] = 'Staff',
-    ['terra\'s staff'] = 'Staff',
-
-    -- Clubs (wands, hammers, maces, etc.)
-    ['club'] = 'Club',
-    ['club hammer'] = 'Club',
-    ['warhammer'] = 'Club',
-    ['maul'] = 'Club',
-    ['blessed hammer'] = 'Club',
-    ['yew wand'] = 'Club',
-    ['solid wand'] = 'Club',
-    ['maple wand'] = 'Club',
-
-    -- Axes
-    ['brass axe'] = 'Axe',
+    ['yew wand +1'] = 'Club',
     ['brass axe +1'] = 'Axe',
-    ['bronze axe'] = 'Axe',
-    ['orcish axe'] = 'Axe',
-    ['tomahawk'] = 'Axe',
-    ['tabar'] = 'Axe',
-    ['tabarzin'] = 'Axe',
-
-    -- Scythes
-    ['scythe'] = 'Scythe',
-    ['bone scythe'] = 'Scythe',
-    ['falcastra'] = 'Scythe',
-    ['plantreaper'] = 'Scythe',
-
-    -- Swords
     ['fencing degen'] = 'Sword',
-    ['centurion\'s sword'] = 'Sword',
-    ['short sword'] = 'Sword',
-    ['sword'] = 'Sword',
-
-    -- Hand-to-Hand
-    ['cesti'] = 'Hand-to-Hand',
-    ['lizard cesti'] = 'Hand-to-Hand',
-    ['san d\'orian cesti'] = 'Hand-to-Hand',
-    ['republic cesti'] = 'Hand-to-Hand',
-    ['federation cesti'] = 'Hand-to-Hand',
 }
 
 local function normalize(name)
@@ -170,9 +166,15 @@ local function getSkillFromName(name)
         return nameToSkill[key]
     end
 
-    -- Fallback partial matches (order matters — more specific first)
+    -- Fallback partial matches (more specific patterns first)
     if key:find('dagger') or key:find('knife') or key:find('baselard') or key:find('kukri') or key:find('kris') or key:find('jambiya') then
         return 'Dagger'
+    end
+    if key:find('great sword') or key:find('greatsword') or key:find('claymore') or key:find('falx') or key:find('zweihander') or key:find('flamberge') or key:find('nagan') then
+        return 'Great Sword'
+    end
+    if key:find('great axe') or key:find('greataxe') or key:find('voulge') or key:find('bhuj') or key:find('bravura') then
+        return 'Great Axe'
     end
     if key:find('staff') or key:find('pole') then
         return 'Staff'
@@ -182,6 +184,15 @@ local function getSkillFromName(name)
     if key:find('sword') or key:find('rapier') or key:find('degen') then return 'Sword' end
     if key:find('club') or key:find('hammer') or key:find('maul') or key:find('mace') or key:find('wand') or key:find('rod') or key:find('cudgel') then
         return 'Club'
+    end
+    if key:find('lance') or key:find('halberd') or key:find('spear') or key:find('trident') or key:find('partisan') or key:find('yari') or key:find('polearm') then
+        return 'Polearm'
+    end
+    if key:find('katana') or key:find('kodachi') or key:find('kunai') or key:find('shinobi') then
+        return 'Katana'
+    end
+    if key:find('tachi') or key:find('great katana') or key:find('nodachi') or key:find('uchigatana') then
+        return 'Great Katana'
     end
     if key:find('cesti') or key:find('knuckles') or key:find('caestus') then
         return 'Hand-to-Hand'
