@@ -29,6 +29,21 @@ local instruments = {
     ['Ballad40'] = {
         Range = 'Kingdom Horn',
     },
+    ['Ballad30'] = {
+        Range = 'Kingdom Horn',
+    },
+    ['Paeon'] = {
+        Range = 'Kingdom Horn',
+    },
+    ['Paeon50'] = {
+        Range = 'Kingdom Horn',
+    },
+    ['Paeon40'] = {
+        Range = 'Kingdom Horn',
+    },
+    ['Paeon30'] = {
+        Range = 'Kingdom Horn',
+    },
     ['Mambo'] = {
         Range = 'Gemshorn',
     },
