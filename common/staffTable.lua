@@ -4,7 +4,7 @@ local staffTable = {
     ['Wind'] = 'Auster\'s Staff',
     ['Earth'] = 'Earth Staff',
     ['Thunder'] = 'Thunder Staff',
-    ['Water'] = 'Water Staff',
+    ['Water'] = 'Neptune\'s Staff',
     ['Light'] = 'Apollo\'s Staff',
     ['Dark'] = 'Pluto\'s Staff'
 };
