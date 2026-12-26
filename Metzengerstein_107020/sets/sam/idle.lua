@@ -1,6 +1,6 @@
 local idle = {
     ['Idle'] = {
-        Main = 'Uchigatana +1',
+        Main = 'Nodachi +1',
         Range = 'Self Bow +1',
         Head = 'Kingdom Bandana',
         Neck = 'Justice Badge',
@@ -15,17 +15,21 @@ local idle = {
         Legs = 'Bone Subligar +1',
         Feet = 'Kingdom Boots',
     },
-    ['Idle10'] = {
-        Main = 'Tachi',
+    ['Idle20'] = {
+        Main = 'Nodachi +1',
         Range = 'Self Bow +1',
-        Head = 'Ryl.Ftm. Bandana',
+        Head = 'Kingdom Bandana',
         Neck = 'Justice Badge',
-        Body = 'Solid Mail',
-        Hands = 'Ryl.Ftm. Gloves',
-        Ring1 = 'Windurstian Ring',
-        Ring2 = 'San d\'Orian Ring',
-        Legs = 'Solid Cuisses',
-        Feet = 'Ryl.Ftm. Boots',
+        Ear1 = 'Bone Earring +1',
+        Ear2 = 'Bone Earring +1',
+        Body = 'Kingdom Vest',
+        Hands = 'Kingdom Gloves',
+        Ring1 = 'Courage Ring +1',
+        Ring2 = 'Courage Ring +1',
+        Back = 'Rabbit Mantle +1',
+        Waist = 'Warrior\'s Belt +1',
+        Legs = 'Bone Subligar +1',
+        Feet = 'Kingdom Boots',
     },
 };
 
