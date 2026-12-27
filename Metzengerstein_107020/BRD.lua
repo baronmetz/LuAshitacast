@@ -16,6 +16,13 @@ local engagedSets   = gFunc.LoadFile('Metzengerstein_107020/sets/brd/engaged.lua
 local interruptSets = gFunc.LoadFile('Metzengerstein_107020/sets/brd/interrupt.lua');
 local instrumentSets = gFunc.LoadFile('Metzengerstein_107020/sets/brd/instruments.lua');
 
+local intEnfeebleSets = gFunc.LoadFile('Metzengerstein_107020/sets/brd/INTEnfeeble.lua');
+local mndEnfeebleSets = gFunc.LoadFile('Metzengerstein_107020/sets/brd/MNDEnfeeble.lua');
+local cureSets        = gFunc.LoadFile('Metzengerstein_107020/sets/brd/cure.lua');
+local divineSets      = gFunc.LoadFile('Metzengerstein_107020/sets/brd/divine.lua');
+local stoneskinSets   = gFunc.LoadFile('Metzengerstein_107020/sets/brd/stoneskin.lua');
+local fastCastSets    = gFunc.LoadFile('Metzengerstein_107020/sets/brd/fastCast.lua');
+
 local resistWaterSets = gFunc.LoadFile('Metzengerstein_107020/sets/resists/water.lua');
 
 local commonSets = gFunc.LoadFile('common/sets/commonSets.lua');
@@ -34,9 +41,16 @@ merge(sets, idleSets);
 merge(sets, restSets);
 merge(sets, engagedSets);
 merge(sets, interruptSets);
-merge(sets, resistWaterSets);
 merge(sets, instrumentSets);
 
+merge(sets, intEnfeebleSets);
+merge(sets, mndEnfeebleSets);
+merge(sets, cureSets);
+merge(sets, divineSets);
+merge(sets, stoneskinSets);
+merge(sets, fastCastSets);
+
+merge(sets, resistWaterSets);
 merge(sets, commonSets);
 
 local fastCast = 0;
