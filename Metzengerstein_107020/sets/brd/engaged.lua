@@ -1,22 +1,22 @@
 local engaged = {
     ['Engaged'] = {
         Main = 'Duel Rapier',
-        Sub = 'Corrosive Baselard',
+        Sub = 'Elegant Shield',
         Waist = 'Tilt Belt',
     },
     ['Engaged50'] = {
         Main = 'Duel Rapier',
-        Sub = 'Corrosive Baselard',
+        Sub = 'Elegant Shield',
         Waist = 'Tilt Belt',
     },
     ['Engaged40'] = {
         Main = 'Corrosive Baselard',
-        Sub = 'Kingdom Dagger',
+        Sub = 'Elegant Shield',
         Waist = 'Tilt Belt',
     },
     ['Engaged30'] = {
-        Main = 'Federation Knife',
-        Sub = 'Centurion\'s Sword',
+        Main = 'Centurion\'s Sword',
+        Sub = 'Pilferer\'s Aspis',
         Waist = 'Warrior\'s Belt +1',
     },
     ['Engaged20'] = {

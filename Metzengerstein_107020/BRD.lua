@@ -123,6 +123,10 @@ profile.HandlePrecast = function()
 end
 
 profile.HandleMidcast = function()
+    local MndDebuffs = T{ 'Slow', 'Paralyze', 'Slow II', 'Paralyze II', 'Addle', 'Addle II' };
+    local ElementalDebuffs = T{ 'Burn', 'Rasp', 'Drown', 'Choke', 'Frost', 'Shock' };
+    local statusCleaners = T{ 'Erase', 'Paralyna', 'Silena', 'Blindna', 'Poisona', 'Cursna', 'Stona', 'Viruna' };
+
     local action = gData.GetAction();
     local player = gData.GetPlayer();
 
@@ -131,8 +135,49 @@ profile.HandleMidcast = function()
     local delay = delayCalculator.calculateDelay(action, fastCast);
     setLeveller.equipInterimLevelSet(player, 'Interrupt', sets, delay);
 
+    if (action.Skill == 'Enfeebling Magic') then
+        setLeveller.equipItem('Main', staffTable[action.Element]);
+        setLeveller.equipItem('Sub', 'Raptor Strap +1');
+        if (MndDebuffs:contains(action.Name)) then
+            setLeveller.equipLevelSet(player, 'MNDEnfeeble', sets);
+        else
+            setLeveller.equipLevelSet(player, 'INTEnfeeble', sets);
+        end
+    elseif (action.Skill == 'Elemental Magic' or action.Skill == 'Ninjutsu') then
+        setLeveller.equipItem('Main', staffTable[action.Element]);
+        setLeveller.equipItem('Sub', 'Raptor Strap +1');
+        if (action.Element == 'Light') then
+            setLeveller.equipLevelSet(player, 'Divine', sets);
+        else
+            setLeveller.equipLevelSet(player, 'ELM', sets);
+        end
+    elseif (action.Skill == 'Dark Magic') then
+        setLeveller.equipItem('Main', staffTable['Dark']);
+        setLeveller.equipItem('Sub', 'Raptor Strap +1');
+        setLeveller.equipLevelSet(player, 'Dark', sets);
+    elseif (action.Skill == 'Healing Magic') then
+        setLeveller.equipItem('Main', staffTable['Light']);
+        setLeveller.equipItem('Sub', 'Raptor Strap +1');
+        setLeveller.equipLevelSet(player, 'Cure', sets);
+
+        if (statusCleaners:contains(action.Name)) then
+            setLeveller.equipItem('Ring2', 'Virology Ring');
+
+            if action.Name == 'Cursna' then
+                setLeveller.equipItem('Legs', 'Cleric\'s Pantaln.');
+                setLeveller.equipItem('Feet', 'Healer\'s Mitts');
+            end
+        end
+    elseif (action.Skill == 'Divine Magic') then
+        setLeveller.equipItem('Main', staffTable['Light']);
+        setLeveller.equipItem('Sub', 'Raptor Strap +1');
+        setLeveller.equipLevelSet(player, 'Divine', sets);
+    end
+
     if (action.Skill == 'Singing') then
         setLeveller.equipLevelSet(player, 'Singing', sets);
+        setLeveller.equipItem('Main', staffTable[action.Element]);
+        setLeveller.equipItem('Sub', 'Raptor Strap +1');
     end
     if (action.Type == 'Bard Song') then
         if (string.match(action.Name, 'Minuet')) then
@@ -164,11 +209,13 @@ profile.HandleMidcast = function()
         end
     end
 
-    if (action.Name == "Sneak") then
+    if action.Name == "Sneak" then
         setLeveller.equipItem("Feet", "Dream Boots +1");
+        setLeveller.equipItem('Back', 'Skulker\'s Cape');
     end
-    if (action.Name == "Invisible") then
+    if action.Name == "Invisible" then
         setLeveller.equipItem("Hands", "Dream Mittens +1");
+        setLeveller.equipItem('Back', 'Skulker\'s Cape');
     end
 end
 

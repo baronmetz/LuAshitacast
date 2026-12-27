@@ -1,24 +1,21 @@
 local instruments = {
     ['Singing'] = {
-        Sub = 'Dream bell +1',
     },
     ['Singing70'] = {
-        Sub = 'Dream bell +1',
     },
     ['Singing60'] = {
-        Sub = 'Dream bell +1',
     },
     ['Singing50'] = {
-        Sub = 'Dream bell +1',
+        Main = 'Dream bell +1',
     },
     ['Singing40'] = {
-        Sub = 'Dream bell +1',
+        Main = 'Dream bell +1',
     },
     ['Singing30'] = {
-        Sub = 'Dream bell +1',
+        Main = 'Dream bell +1',
     },
     ['Singing20'] = {
-        Sub = 'Dream bell +1',
+        Main = 'Dream bell +1',
     },
     ['Ballad'] = {
         Range = 'Kingdom Horn',
