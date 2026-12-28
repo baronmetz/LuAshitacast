@@ -9,53 +9,12 @@ local aketon = gFunc.LoadFile('common/aketoncheck.lua');
 local staffTable = gFunc.LoadFile('common/staffTable.lua');
 local quoter = gFunc.LoadFile('common/quoter.lua');
 
+local idleSets = gFunc.LoadFile('Metzengerstein_107020/sets/rng/idle.lua');
+
 local commonSets = gFunc.LoadFile('common/sets/commonSets.lua');
 
 local profile = {};
 local sets = {
-    ['Idle'] = {
-        Main = 'Decurion\'s Dagger',
-        Head = 'Lizard helm +1',
-        Neck = 'Ranger\'s Necklace',
-        Ear1 = 'Bone Earring +1',
-        Ear2 = 'Bone Earring +1',
-        Body = 'Fine Jerkin',
-        Hands = 'Lizard Gloves',
-        Ring1 = 'Courage Ring +1',
-        Ring2 = 'Courage Ring +1',
-        Back = 'Rabbit Mantle +1',
-        Waist = 'Silver Obi +1',
-        Legs = 'Lizard Trousers',
-        Feet = 'Lizard Ledelsens',
-    },
-    ['Idle20'] = {
-        Main = 'Decurion\'s Dagger',
-        Head = 'Lizard helm +1',
-        Neck = 'Ranger\'s Necklace',
-        Ear1 = 'Bone Earring +1',
-        Ear2 = 'Bone Earring +1',
-        Body = 'Fine Jerkin',
-        Hands = 'Lizard Gloves',
-        Ring1 = 'Courage Ring +1',
-        Ring2 = 'Courage Ring +1',
-        Back = 'Rabbit Mantle +1',
-        Waist = 'Silver Obi +1',
-        Legs = 'Lizard Trousers',
-        Feet = 'Lizard Ledelsens',
-    },
-    ['Idle10'] = {
-        Main = 'Brass Dagger +1',
-        Head = 'Ryl.Ftm. Bandana',
-        Neck = 'Ranger\'s Necklace',
-        Body = 'Linen Robe',
-        Hands = 'Ryl.Ftm. Gloves',
-        Ring1 = 'Courage Ring +1',
-        Ring2 = 'Courage Ring +1',
-        Back = 'Rabbit Mantle +1',
-        Waist = 'Heko Obi +1',
-        Legs = 'Linen Slops',
-        Feet = 'Ryl.Ftm. Boots',
-    },
 };
 
 local function merge(t1, t2)
@@ -64,6 +23,7 @@ local function merge(t1, t2)
     end
 end
 
+merge(sets, idleSets);
 merge(sets, commonSets);
 
 local fastCast = 0;
