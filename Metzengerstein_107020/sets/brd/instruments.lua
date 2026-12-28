@@ -6,10 +6,10 @@ local instruments = {
     ['Singing60'] = {
     },
     ['Singing50'] = {
-        Main = 'Dream bell +1',
+        Main = 'Paper Knife',
     },
     ['Singing40'] = {
-        Main = 'Dream bell +1',
+        Main = 'Paper Knife',
     },
     ['Singing30'] = {
         Main = 'Dream bell +1',
