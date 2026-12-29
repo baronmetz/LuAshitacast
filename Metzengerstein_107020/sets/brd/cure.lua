@@ -9,7 +9,6 @@ local cure = {
         Ring1 = 'Tamas Ring',
         Ring2 = 'Kshama Ring No.9',
         Legs = 'Wonder Braccae',
-        Feet = 'Seer\'s Pumps +1',
     },
     ['Cure50'] = {
         Neck = 'Promise Badge',
@@ -21,7 +20,6 @@ local cure = {
         Ring1 = 'Tamas Ring',
         Ring2 = 'Kshama Ring No.9',
         Legs = 'Wonder Braccae',
-        Feet = 'Seer\'s Pumps +1',
     },
     ['Cure40'] = {
         Neck = 'Promise Badge',
@@ -30,7 +28,6 @@ local cure = {
         Ring1 = 'San d\'Orian Ring',
         Ring2 = 'Tamas Ring',
         Legs = 'Wonder Braccae',
-        Feet = 'Seer\'s Pumps +1',
     },
     ['Cure30'] = {
         Neck = 'Justice Badge',
@@ -39,7 +36,6 @@ local cure = {
         Ring1 = 'San d\'Orian Ring',
         Ring2 = 'Tamas Ring',
         Legs = 'Wonder Braccae',
-        Feet = 'Seer\'s Pumps +1',
     },
     ['Cure20'] = {
         Neck = 'Justice Badge',

@@ -21,6 +21,30 @@ local divine = {
         Legs = 'Wonder Braccae',
         Feet = 'Seer\'s Pumps +1',
     },
+    ['Divine40'] = {
+        Neck = 'Promise Badge',
+        Body = 'Wonder Kaftan',
+        Hands = 'Baron\'s Cuffs',
+        Ring1 = 'San d\'Orian Ring',
+        Ring2 = 'Tamas Ring',
+        Legs = 'Wonder Braccae',
+        Feet = 'Seer\'s Pumps +1',
+    },
+    ['Divine30'] = {
+        Neck = 'Justice Badge',
+        Body = 'Baron\'s Saio',
+        Hands = 'Baron\'s Cuffs',
+        Ring1 = 'San d\'Orian Ring',
+        Ring2 = 'Tamas Ring',
+        Legs = 'Wonder Braccae',
+        Feet = 'Seer\'s Pumps +1',
+    },
+    ['Divine20'] = {
+        Neck = 'Justice Badge',
+        Body = 'Baron\'s Saio',
+        Hands = 'Baron\'s Cuffs',
+        Ring1 = 'San d\'Orian Ring',
+    }
 };
 
 return divine;

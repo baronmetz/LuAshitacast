@@ -1,19 +1,14 @@
 local stoneskin = {
     ['Stoneskin'] = {
-        Main = 'Kirin\'s Pole',
-        Sub = 'Raptor Strap +1',
-        Ammo = 'Holy Ampulla',
-        Head = 'Mahatma Hat',
-        Neck = 'Ajari Necklace',
+        Neck = 'Promise Badge',
         Ear1 = 'Geist Earring',
         Ear2 = 'Geist Earring',
-        Body = 'Errant Hpl.',
+        Body = 'Wonder Kaftan',
         Back = 'Red Cape +1',
+        Hands = 'Baron\'s Cuffs',
         Ring1 = 'Tamas Ring',
         Ring2 = 'Kshama Ring No.9',
-        Waist = 'Cleric\'s Belt',
-        Legs = 'Blessed Trousers',
-        Feet = 'Cleric\'s Duckbills',
+        Legs = 'Wonder Braccae',
     },
     ['Stoneskin70'] = {
         Main = 'Water Staff',
@@ -30,7 +25,6 @@ local stoneskin = {
         Waist = 'Cleric\'s Belt',
         Hands = 'Healer\'s mitts',
         Legs = 'Healer\'s Pantaln.',
-        Feet = 'Seer\'s Pumps +1',
     },
     ['Stoneskin60'] = {
         Main = 'Water Staff',
@@ -46,19 +40,40 @@ local stoneskin = {
         Back = 'Red Cape +1',
         Hands = 'Healer\'s mitts',
         Legs = 'Healer\'s Pantaln.',
-        Feet = 'Seer\'s Pumps +1',
     },
     ['Stoneskin50'] = {
-        Main = 'Blessed Hammer',
-        Ammo = 'Holy Ampulla',
-        Neck = 'Justice Badge',
+        Neck = 'Promise Badge',
         Ear1 = 'Geist Earring',
         Ear2 = 'Geist Earring',
+        Body = 'Wonder Kaftan',
         Back = 'Red Cape +1',
+        Hands = 'Baron\'s Cuffs',
         Ring1 = 'Tamas Ring',
+        Ring2 = 'Kshama Ring No.9',
         Legs = 'Wonder Braccae',
-        Feet = 'Seer\'s Pumps +1',
     },
+    ['Stoneskin40'] = {
+        Neck = 'Promise Badge',
+        Body = 'Wonder Kaftan',
+        Hands = 'Baron\'s Cuffs',
+        Ring1 = 'San d\'Orian Ring',
+        Ring2 = 'Tamas Ring',
+        Legs = 'Wonder Braccae',
+    },
+    ['Stoneskin30'] = {
+        Neck = 'Justice Badge',
+        Body = 'Baron\'s Saio',
+        Hands = 'Baron\'s Cuffs',
+        Ring1 = 'San d\'Orian Ring',
+        Ring2 = 'Tamas Ring',
+        Legs = 'Wonder Braccae',
+    },
+    ['Stoneskin20'] = {
+        Neck = 'Justice Badge',
+        Body = 'Baron\'s Saio',
+        Hands = 'Baron\'s Cuffs',
+        Ring1 = 'San d\'Orian Ring',
+    }
 };
 
 return stoneskin;

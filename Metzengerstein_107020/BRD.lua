@@ -59,8 +59,62 @@ profile.Sets = sets;
 profile.Packer = {
 };
 
+function protect(cmd)
+    local tier = 1;
+    local player = gData.GetPlayer();
+    local playerLevel = player.MainJobSync;
+    if (cmd == 'protectra') then
+        playerLevel = playerLevel / 2;
+    end
+
+    if (playerLevel >= 63) then tier = 4;
+    elseif (playerLevel >= 47) then tier = 3;
+    elseif (playerLevel >= 27) then tier = 2;
+    end
+
+    local spellName = cmd ..  tier;
+    AshitaCore:GetChatManager():QueueCommand(1, '/ma ' .. spellName);  -- Or <me> / <stpt> etc.
+end
+
+function shell(cmd)
+    local tier = 1;
+    local player = gData.GetPlayer();
+    local playerLevel = player.MainJobSync;
+    if (cmd == 'shellra') then
+        playerLevel = playerLevel / 2;
+    end
+
+    if (playerLevel >= 68) then tier = 4;
+    elseif (playerLevel >= 57) then tier = 3;
+    elseif (playerLevel >= 37) then tier = 2;
+    end
+
+    local spellName = cmd ..  tier;
+    AshitaCore:GetChatManager():QueueCommand(1, '/ma ' .. spellName);  -- Or <me> / <stpt> etc.
+end
+
+function raise(cmd)
+    local tier = 1;
+    local player = gData.GetPlayer();
+    local playerLevel = player.MainJobSync / 2;
+
+    if (playerLevel >= 70) then tier = 3;
+    elseif (playerLevel >= 56) then tier = 2;
+    end
+
+    local spellName = cmd ..  tier;
+    AshitaCore:GetChatManager():QueueCommand(1, '/ma ' .. spellName);  -- Or <me> / <stpt> etc.
+end
+
 profile.OnLoad = function()
     gSettings.AllowAddSet = true;
+
+    AshitaCore:GetChatManager():QueueCommand(-1, '/alias /protect /lac fwd protect');
+    AshitaCore:GetChatManager():QueueCommand(-1, '/alias /protectra /lac fwd protectra');
+    AshitaCore:GetChatManager():QueueCommand(-1, '/alias /shell /lac fwd shell');
+    AshitaCore:GetChatManager():QueueCommand(-1, '/alias /shellra /lac fwd shellra');
+    AshitaCore:GetChatManager():QueueCommand(-1, '/alias /raise /lac fwd raise');
+    AshitaCore:GetChatManager():QueueCommand(-1, '/alias /reraise /lac fwd reraise');
 
     AshitaCore:GetChatManager():QueueCommand(-1, '/alias /synth /lac fwd synth');
     AshitaCore:GetChatManager():QueueCommand(-1, '/alias /resist /lac fwd resist');
@@ -81,6 +135,18 @@ profile.HandleCommand = function(args)
     if (#args == 0) then return; end
 
     local cmd = args[1]:lower();
+    if (string.match(cmd, 'protect')) then
+        protect(cmd);
+    end
+
+    if (string.match(cmd, 'shell')) then
+        shell(cmd);
+    end
+
+    if (string.match(cmd, 'raise')) then
+        raise(cmd);
+    end
+
     if (cmd == 'synth') then
         synthFunc.synth(args);
     end
