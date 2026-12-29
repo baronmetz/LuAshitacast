@@ -15,6 +15,23 @@ local commonSets = gFunc.LoadFile('common/sets/commonSets.lua');
 
 local profile = {};
 local sets = {
+    ['Idle'] = {
+        Main = 'Decurion\'s Dagger',
+        Range = 'Power Bow +1',
+        Ammo = 'Wooden Arrow',
+        Head = 'Kingdom Bandana',
+        Neck = 'Ranger\'s Necklace',
+        Ear1 = 'Bone Earring +1',
+        Ear2 = 'Bone Earring +1',
+        Body = 'Kingdom Vest',
+        Hands = 'Kingdom Gloves',
+        Ring1 = 'Courage Ring +1',
+        Ring2 = 'Courage Ring +1',
+        Back = 'Rabbit Mantle +1',
+        Waist = 'Silver Obi +1',
+        Legs = 'Baron\'s Slops',
+        Feet = 'Kingdom Boots',
+    },
 };
 
 local function merge(t1, t2)
