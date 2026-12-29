@@ -1,5 +1,6 @@
 local idle = {
     ['Idle'] = {
+        Main = 'Earth Staff',
         Ammo = 'Sweet Sachet',
         Neck = 'Beak Necklace +1',
         Ear1 = 'Geist Earring',
