@@ -1,17 +1,17 @@
 local idle = {
     ['Idle'] = {
-        Main = 'Lgn. Scythe',
-        Head = 'Ryl.Ftm. Bandana',
+        Main = 'Republic Scythe',
+        Head = 'Kingdom Bandana',
         Neck = 'Justice Badge',
         Ear1 = 'Bone Earring +1',
         Ear2 = 'Bone Earring +1',
-        Body = 'Solid Mail',
-        Hands = 'Ryl.Ftm. Gloves',
+        Body = 'Kingdom Vest',
+        Hands = 'Kingdom Gloves',
         Ring1 = 'Courage Ring +1',
         Ring2 = 'Courage Ring +1',
         Back = 'Rabbit Mantle +1',
-        Waist = 'Blood Stone',
-        Legs = 'Linen Slops',
+        Waist = 'Warrior\'s Belt +1',
+        Legs = 'Bone Subligar +1',
         Feet = 'Kingdom Boots',
     },
     ['Idle70'] = {
