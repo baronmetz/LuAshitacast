@@ -7,6 +7,14 @@ local rest = {
         Waist = 'Hierarch Belt',
         Legs = 'Baron\'s Slops',
     },
+    ['Rest70'] = {
+        Main = 'Pluto\'s Staff',
+        Neck = 'Beak Necklace +1',
+        Ear2 = 'Antivenom Earring',
+        Back = 'Invigorating Cape',
+        Waist = 'Hierarch Belt',
+        Legs = 'Baron\'s Slops',
+    },
     ['Rest60'] = {
         Main = 'Pluto\'s Staff',
         Neck = 'Beak Necklace +1',

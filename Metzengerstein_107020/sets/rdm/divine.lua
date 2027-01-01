@@ -11,6 +11,18 @@ local divine = {
         Waist = 'Ryl.Kgt. Belt',
         Legs = 'Wonder Braccae',
     },
+    ['Divine70'] = {
+        Neck = 'Promise Badge',
+        Ear1 = 'Geist Earring',
+        Ear2 = 'Geist Earring',
+        Body = 'Baron\'s Saio',
+        Hands = 'Mst.Cst. Bracelets',
+        Ring1 = 'Tamas Ring',
+        Ring2 = 'Kshama Ring No.9',
+        Back = 'Red Cape +1',
+        Waist = 'Ryl.Kgt. Belt',
+        Legs = 'Wonder Braccae',
+    },
     ['Divine60'] = {
         Neck = 'Promise Badge',
         Ear1 = 'Geist Earring',
