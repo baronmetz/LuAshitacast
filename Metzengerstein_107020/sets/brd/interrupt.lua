@@ -3,6 +3,10 @@ local interrupt = {
         Neck = 'Willpower Torque',
         Waist = 'Silver Obi +1',
     },
+    ['Interrupt60'] = {
+        Neck = 'Willpower Torque',
+        Waist = 'Silver Obi +1',
+    },
     ['Interrupt50'] = {
         Neck = 'Willpower Torque',
         Waist = 'Silver Obi +1',

@@ -3,6 +3,16 @@ local rest = {
         Main = 'Pluto\'s Staff',
         Neck = 'Beak Necklace +1',
         Ear1 = 'Antivenom Earring',
+        Body = 'Royal Cloak',
+        Back = 'Invigorating Cape',
+        Legs = 'Baron\'s Slops',
+    },
+    ['Rest60'] = {
+        Main = 'Pluto\'s Staff',
+        Neck = 'Beak Necklace +1',
+        Ear1 = 'Antivenom Earring',
+        Body = 'Royal Cloak',
+        Back = 'Invigorating Cape',
         Legs = 'Baron\'s Slops',
     },
     ['Rest50'] = {
