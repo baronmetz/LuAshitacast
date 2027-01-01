@@ -199,7 +199,12 @@ profile.HandlePrecast = function()
     local player = gData.GetPlayer();
     local action = gData.GetAction();
 
-    fastCast = 0;
+    setLeveller.equipLevelSet(player, 'FastCast', sets);
+    if (player.MainJobSync == 75) then
+        fastCast = 4;
+    else
+        fastCast = 0;
+    end
 end
 
 profile.HandleMidcast = function()
@@ -239,15 +244,6 @@ profile.HandleMidcast = function()
         setLeveller.equipItem('Main', staffTable['Light']);
         setLeveller.equipItem('Sub', 'Raptor Strap +1');
         setLeveller.equipLevelSet(player, 'Cure', sets);
-
-        if (statusCleaners:contains(action.Name)) then
-            setLeveller.equipItem('Ring2', 'Virology Ring');
-
-            if action.Name == 'Cursna' then
-                setLeveller.equipItem('Legs', 'Cleric\'s Pantaln.');
-                setLeveller.equipItem('Feet', 'Healer\'s Mitts');
-            end
-        end
     elseif (action.Skill == 'Divine Magic') then
         setLeveller.equipItem('Main', staffTable['Light']);
         setLeveller.equipItem('Sub', 'Raptor Strap +1');
@@ -287,6 +283,10 @@ profile.HandleMidcast = function()
         elseif (string.match(action.Name, 'Etude')) then
             setLeveller.equipLevelSet(player, 'Etude', sets);
         end
+    end
+
+    if action.Name == 'Stoneskin' then
+        setLeveller.equipLevelSet(player, 'Stoneskin', sets);
     end
 
     if action.Name == "Sneak" then
