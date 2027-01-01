@@ -1,7 +1,7 @@
 local idle = {
     ['Idle'] = {
-        Main = 'Duel Rapier',
-        Sub = 'Elegant Shield',
+        Main = 'Earth Staff',
+        Sub = 'Raptor Strap +1',
         Range = 'Kingdom Horn',
         Head = 'Raven Beret',
         Neck = 'Spike Necklace',
@@ -17,8 +17,8 @@ local idle = {
         Feet = 'Crow Gaiters',
     },
     ['Idle60'] = {
-        Main = 'Duel Rapier',
-        Sub = 'Elegant Shield',
+        Main = 'Earth Staff',
+        Sub = 'Raptor Strap +1',
         Range = 'Kingdom Horn',
         Head = 'Raven Beret',
         Neck = 'Spike Necklace',
