@@ -13,7 +13,7 @@ local engaged = {
         Ring2 = 'Deft Ring +1',
         Back = 'Ryl. Army Mantle',
         Waist = 'Tilt Belt',
-        Legs = 'Crow Hose',
+        Legs = 'Cmb.Cst. Slacks',
         Feet = 'Warlock\'s Boots',
     },
     ['Engaged70'] = {
@@ -30,7 +30,7 @@ local engaged = {
         Ring2 = 'Deft Ring +1',
         Back = 'Ryl. Army Mantle',
         Waist = 'Tilt Belt',
-        Legs = 'Crow Hose',
+        Legs = 'Cmb.Cst. Slacks',
         Feet = 'Warlock\'s Boots',
     },
     ['Engaged60'] = {
@@ -48,7 +48,7 @@ local engaged = {
         Ring2 = 'Deft Ring +1',
         Back = 'Ryl. Army Mantle',
         Waist = 'Tilt Belt',
-        Legs = 'Crow Hose',
+        Legs = 'Cmb.Cst. Slacks',
         Feet = 'Warlock\'s Boots',
     },
     ['Engaged50'] = {
@@ -66,7 +66,7 @@ local engaged = {
         Ring2 = 'Deft Ring +1',
         Back = 'Bat Cape',
         Waist = 'Tilt Belt',
-        Legs = 'Crow Hose',
+        Legs = 'Cmb.Cst. Slacks',
         Feet = 'Crow Gaiters',
     },
     ['Engaged40'] = {
